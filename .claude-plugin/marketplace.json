@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "vosu",
+  "owner": {
+    "name": "VOSU AI",
+    "url": "https://vosu.ai"
+  },
+  "metadata": {
+    "description": "VOSU plugins for AI coding agents \u2014 generate images and videos with leading models using your VOSU account and credits."
+  },
+  "plugins": [
+    {
+      "name": "vosu",
+      "source": "./plugins/vosu",
+      "description": "Generate images and videos with Nano Banana 2, Seedance, Veo, Kling, Flux and more \u2014 inside Claude, on your VOSU credits.",
+      "category": "design"
+    }
+  ]
+}

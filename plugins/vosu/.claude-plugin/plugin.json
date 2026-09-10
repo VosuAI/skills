@@ -1,0 +1,20 @@
+{
+  "name": "vosu",
+  "displayName": "VOSU",
+  "version": "1.0.0",
+  "description": "Generate images and videos with leading AI models (Nano Banana 2, Seedream, Flux, Seedance, Veo, Kling) using your existing VOSU account and credits.",
+  "author": {
+    "name": "VOSU AI",
+    "url": "https://vosu.ai"
+  },
+  "homepage": "https://vosu.ai/mcp",
+  "repository": "https://github.com/VosuAI/skills",
+  "license": "MIT",
+  "keywords": [
+    "image-generation",
+    "video-generation",
+    "ai",
+    "creative",
+    "mcp"
+  ]
+}
