@@ -2,13 +2,13 @@
 name: animate-photo
 version: 1.0.0
 description: |
-  Turn an existing photo or image into a video with VOSU — including images the user drops into the chat, which need uploading first. Use when: "animate this photo", "make this picture move", "turn this image into a video", "bring this photo to life", "make a video from this image", or when the user attaches an image and asks for video. NOT for text-only video (use /vosu:generate), and NOT for still images (use /vosu:generate or /vosu:product-photoshoot).
+  Turn an existing photo or image into a video with VOSU — including images the user drops into the chat, which need uploading first. Use when: "animate this photo", "make this picture move", "turn this image into a video", "bring this photo to life", "make a video from this image", or when the user attaches an image and asks for video. NOT for text-only video (use the `generate` skill), and NOT for still images (use the `generate` skill or the `product-photoshoot` skill).
 argument-hint: "[motion description] [--duration <seconds>] [--model <name>]"
 ---
 
 # Animating a photo
 
-Read **/vosu:generate** first — its cost, retry and polling rules apply here.
+Read the **`generate`** skill first — its cost, retry and polling rules apply here.
 
 ## The failure this skill exists to prevent
 

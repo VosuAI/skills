@@ -1,18 +1,30 @@
 # VOSU skills
 
-Generate images and videos with leading AI models — Nano Banana 2, Seedream, Flux,
-Seedance, Veo, Kling and more — from inside your AI assistant, billed to your existing
-[VOSU](https://vosu.ai) account and credits.
+Generate images, videos and 3D models with leading AI models — Nano Banana 2,
+Seedream, Flux, Seedance, Veo, Kling and more — from inside your AI assistant,
+billed to your existing [VOSU](https://vosu.ai) account and credits.
 
-## Install for Claude Code
+One plugin, packaged for **Claude** and for **ChatGPT / Codex**, both talking to the
+same VOSU MCP server at `https://vosu.ai/mcp`.
+
+## Install
+
+**Claude Code**
 
 ```bash
 /plugin marketplace add VosuAI/skills
 /plugin install vosu@vosu
 ```
 
-Nothing else to install. The first time you use a tool that touches your account,
-Claude shows a **Connect** card — sign in with VOSU once and you're done.
+**Codex** — open this repository in Codex; it discovers
+`.agents/plugins/marketplace.json`. Install `vosu` from the `vosu` marketplace.
+Skills appear as `$vosu:generate`, `$vosu:animate-photo`, …
+
+**ChatGPT** — find **VOSU** in the ChatGPT plugin directory, or add
+`https://vosu.ai/mcp` as a connector in developer mode.
+
+Nothing else to install. The first time a tool touches your account you'll be
+asked to sign in to VOSU once.
 
 ## What you get
 
@@ -27,57 +39,55 @@ Claude shows a **Connect** card — sign in with VOSU once and you're done.
 | `upload_media` | free | Drop in a local image, get a hosted URL |
 | `generate_image` | spends credits | Text → image, or edit an existing image |
 | `generate_video_model` | spends credits | Text → video, or animate an image |
+| `generate_3d` | spends credits (hundreds per model) | Image → textured 3D model (`.glb`) |
+| `blender_*` (8 tools) | free | Drive your open Blender — **Claude and Codex only**, needs the VOSU Blender add-on signed in |
+
+Every prompt passes a content-safety check before anything is charged.
 
 **Skills**, which teach the assistant how to use those tools well:
 
 | Skill | For |
 |---|---|
-| `/vosu:generate` | General image and video generation — model choice, settings, cost rules |
-| `/vosu:animate-photo` | Turn a photo into a video, including one attached in chat |
-| `/vosu:product-photoshoot` | Studio and lifestyle product photography |
-| `/vosu:youtube-thumbnail` | High-CTR thumbnails and vertical video covers |
+| `generate` | General image, video and 3D generation — model choice, settings, cost rules |
+| `animate-photo` | Turn a photo into a video, including one attached in chat |
+| `product-photoshoot` | Studio and lifestyle product photography |
+| `youtube-thumbnail` | High-CTR thumbnails and vertical video covers |
 
-Claude picks these up from what you ask; you can also invoke one by name.
+The assistant picks these up from what you ask; you can also invoke one by name
+(`/vosu:generate` in Claude, `$vosu:generate` in Codex).
 
 ## Layout
 
 ```
-.claude-plugin/marketplace.json   the marketplace, listing every Claude plugin below
-plugins/                          installable Claude Code plugin packages
-  vosu/                             the VOSU connector + 4 task skills
-platforms/                        platforms with no package format
-  chatgpt/                          how to connect VOSU to ChatGPT, and what it needs
+.claude-plugin/marketplace.json    Claude marketplace         → ./plugins/vosu
+.agents/plugins/marketplace.json   Codex / ChatGPT marketplace → ./plugins/vosu
+plugins/vosu/
+  .claude-plugin/plugin.json       Claude manifest
+  .codex-plugin/plugin.json        OpenAI manifest (listing metadata)
+  .mcp.json                        the VOSU MCP server — shared
+  skills/                          the four skills — shared
 ```
 
-## Why only Claude has a package
-
-Of the platforms VOSU targets, **only Claude Code has a packaged plugin format**.
-Everything else consumes the MCP server URL directly:
-
-| Platform | What ships |
-|---|---|
-| Claude Code | a plugin package — `plugins/vosu/` |
-| Claude.ai / Desktop | the connector URL, added in settings |
-| ChatGPT | the MCP server itself — see [`platforms/chatgpt/`](platforms/chatgpt/) |
-
-So this repo is deliberately small. Everything real lives in the MCP server at
-`https://vosu.ai/mcp` — the tools, the interactive widgets, and the OAuth. New
-platforms get a folder under `platforms/` if they need no package, or under
-`plugins/` if they do.
+One plugin directory carries both manifests, so the skills and the server
+config exist once. Everything real — the tools, the interactive widgets, the
+OAuth — lives in the MCP server, not here.
 
 ## Requirements
 
 A VOSU account with available credits — sign up at [vosu.ai](https://vosu.ai).
-Generation spends credits; browsing and status checks are free.
+Generation spends credits; browsing, status checks and Blender control are free.
 
 ## Development
 
 ```bash
-claude --plugin-dir ./plugins/vosu       # load without installing
+claude --plugin-dir ./plugins/vosu            # load in Claude without installing
 claude plugin validate ./plugins/vosu --strict
+claude plugin validate . --strict
 ```
 
-Then `/reload-plugins` inside the session to pick up edits.
+Edit a skill once in `plugins/vosu/skills/` — both platforms read the same file.
+Refer to other skills by plain name (the `generate` skill), never by a
+platform-specific slash or `$` form, so the text reads right everywhere.
 
 ## Links
 

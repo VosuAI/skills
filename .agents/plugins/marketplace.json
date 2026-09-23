@@ -1,0 +1,20 @@
+{
+  "name": "vosu",
+  "interface": {
+    "displayName": "VOSU"
+  },
+  "plugins": [
+    {
+      "name": "vosu",
+      "source": {
+        "source": "local",
+        "path": "./plugins/vosu"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}

@@ -2,13 +2,13 @@
 name: youtube-thumbnail
 version: 1.0.0
 description: |
-  High-click-through YouTube thumbnails and vertical video covers, generated with VOSU. Builds an honest curiosity gap, keeps a referenced face recognisable, and renders text that is legible at phone size. Use when: "make a YouTube thumbnail", "thumbnail for this video", "MrBeast-style cover", "Shorts cover", "video cover image", or "make my video clickable". NOT for the video itself (use /vosu:generate or /vosu:animate-photo), and NOT for product catalog shots (use /vosu:product-photoshoot).
+  High-click-through YouTube thumbnails and vertical video covers, generated with VOSU. Builds an honest curiosity gap, keeps a referenced face recognisable, and renders text that is legible at phone size. Use when: "make a YouTube thumbnail", "thumbnail for this video", "MrBeast-style cover", "Shorts cover", "video cover image", or "make my video clickable". NOT for the video itself (use the `generate` skill or the `animate-photo` skill), and NOT for product catalog shots (use the `product-photoshoot` skill).
 argument-hint: "[video topic or title] [--face <image>] [--ratio 16:9|9:16]"
 ---
 
 # YouTube thumbnail
 
-Read **/vosu:generate** first — its cost, retry and polling rules apply here.
+Read the **`generate`** skill first — its cost, retry and polling rules apply here.
 
 ## Brief
 
@@ -20,7 +20,7 @@ Ask these together in one message:
 4. **Ratio** — `16:9` for YouTube, `9:16` for Shorts / Reels / TikTok
 
 If they supply a face, upload it with `upload_media` first (see
-/vosu:animate-photo) and pass the returned URL as `image_url`.
+the `animate-photo` skill) and pass the returned URL as `image_url`.
 
 ## The one rule: the gap must be honest
 

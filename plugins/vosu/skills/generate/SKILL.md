@@ -2,15 +2,16 @@
 name: generate
 version: 1.0.0
 description: |
-  General image and video generation through VOSU — picking a model, choosing settings, and spending credits safely. Use when: "generate an image", "make a video of...", "create a picture of...", "use VOSU to make", or any open-ended generation request. Also read this first from any other VOSU skill — it holds the cost and polling rules they all depend on. NOT for animating an existing photo (use /vosu:animate-photo), product catalog shots (use /vosu:product-photoshoot), or video covers (use /vosu:youtube-thumbnail).
+  General image and video generation through VOSU — picking a model, choosing settings, and spending credits safely. Use when: "generate an image", "make a video of...", "create a picture of...", "use VOSU to make", or any open-ended generation request. Also read this first from any other VOSU skill — it holds the cost and polling rules they all depend on. NOT for animating an existing photo (use the `animate-photo` skill), product catalog shots (use the `product-photoshoot` skill), or video covers (use the `youtube-thumbnail` skill).
 argument-hint: "[what to generate] [--video] [--model <name>]"
 ---
 
 # Generating with VOSU
 
-`generate_image` and `generate_video_model` are the only tools that **spend the
-user's credits**. Everything else — `check_balance`, `show_media`, `show_images`,
-`show_videos`, `get_generation_status`, `upload_media` — is free.
+`generate_image`, `generate_video_model` and `generate_3d` are the tools that
+**spend the user's credits** — `generate_3d` costs hundreds per model, so always
+say the price first. `check_balance`, `show_media`, `show_images`, `show_videos`,
+`get_generation_status` and `upload_media` are free.
 
 ## The three rules that matter most
 
@@ -61,7 +62,7 @@ Rough shape at the time of writing:
 | `aspect_ratio` | both | `16:9`, `9:16`, `1:1` … defaults to `16:9` |
 | `duration` | video | **required** — drives the per-second charge |
 | `resolution` | video | `720p` / `1080p` / `4k`; varies by model, costs more |
-| `image_url` | both | a hosted URL — see /vosu:animate-photo for chat attachments |
+| `image_url` | all three | a hosted URL — see the `animate-photo` skill for chat attachments |
 
 A value the chosen model does not support is **snapped to its nearest** and the
 result says so. That is a safety net, not a licence to guess: a snapped duration

@@ -2,13 +2,13 @@
 name: product-photoshoot
 version: 1.0.0
 description: |
-  Studio-quality product photography from a plain product shot — clean e-commerce cutouts, lifestyle scenes, and variant sets, generated with VOSU. Use when: "product photos", "make this look professional", "studio shot of my product", "e-commerce photos", "lifestyle shots for my product", "product on a white background", or when a user shares a product image and wants it to sell. NOT for animating the product (use /vosu:animate-photo), video covers (use /vosu:youtube-thumbnail), or open-ended image generation (use /vosu:generate).
+  Studio-quality product photography from a plain product shot — clean e-commerce cutouts, lifestyle scenes, and variant sets, generated with VOSU. Use when: "product photos", "make this look professional", "studio shot of my product", "e-commerce photos", "lifestyle shots for my product", "product on a white background", or when a user shares a product image and wants it to sell. NOT for animating the product (use the `animate-photo` skill), video covers (use the `youtube-thumbnail` skill), or open-ended image generation (use the `generate` skill).
 argument-hint: "[product] [--style studio|lifestyle] [--ratio 1:1|4:5|16:9]"
 ---
 
 # Product photoshoot
 
-Read **/vosu:generate** first — its cost, retry and polling rules apply here.
+Read the **`generate`** skill first — its cost, retry and polling rules apply here.
 
 ## Brief before you generate
 
@@ -25,7 +25,7 @@ rather than one at a time:
 4. **How many variants** — each one is a separate charge.
 
 If the user gives a photo, run it through `upload_media` first (see
-/vosu:animate-photo for why an attachment cannot go straight into `image_url`).
+the `animate-photo` skill for why an attachment cannot go straight into `image_url`).
 
 ## Aspect ratio by destination
 

@@ -1,0 +1,31 @@
+{
+  "name": "vosu",
+  "version": "1.1.0",
+  "description": "Generate images, videos and 3D models with leading AI models (Nano Banana 2, Seedream, Flux, Seedance, Veo, Kling) using your existing VOSU account and credits.",
+  "author": {
+    "name": "VOSU AI",
+    "url": "https://vosu.ai"
+  },
+  "homepage": "https://vosu.ai/mcp",
+  "repository": "https://github.com/VosuAI/skills",
+  "license": "MIT",
+  "keywords": ["image-generation", "video-generation", "3d", "ai", "creative", "mcp"],
+  "interface": {
+    "displayName": "VOSU",
+    "shortDescription": "Generate images and videos",
+    "longDescription": "Generate images, videos and 3D models with leading AI models using your VOSU account and credits. Describe what you want and pick a model, animate a photo you upload, and browse, replay or download everything you have generated. Every generation states its cost first, and prompts pass a content-safety check before anything is charged.",
+    "developerName": "VOSU AI",
+    "category": "Design",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://vosu.ai",
+    "privacyPolicyURL": "https://vosu.ai/policy/privacy",
+    "termsOfServiceURL": "https://vosu.ai/policy/tos",
+    "defaultPrompt": [
+      "Make a studio product photo of my coffee mug",
+      "Animate this photo into a 5 second video",
+      "Show me everything I've generated with VOSU"
+    ]
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
