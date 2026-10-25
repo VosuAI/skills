@@ -10,6 +10,7 @@
   "homepage": "https://vosu.ai/mcp",
   "repository": "https://github.com/VosuAI/skills",
   "license": "MIT",
+  "privacyPolicyUrl": "https://vosu.ai/policy/privacy",
   "keywords": [
     "3d",
     "ai",
