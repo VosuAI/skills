@@ -13,6 +13,10 @@ argument-hint: "[what to generate] [--video] [--model <name>]"
 say the price first. `check_balance`, `show_media`, `show_images`, `show_videos`,
 `get_generation_status` and `upload_media` are free.
 
+To improve a picture the user already has (upscale, sharpen, enhance, "make it
+better"), call `upscale_image`, never `generate_image`: every `generate_image`
+model repaints the picture and changes faces, text and details.
+
 ## The three rules that matter most
 
 These apply to every VOSU skill, not just this one.

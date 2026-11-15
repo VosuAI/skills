@@ -23,10 +23,16 @@ attachment all fail — and on `generate_video_model` the failure costs credits.
 
 **If the user gave a public image URL**, use it directly — skip to step 2.
 
-**If the image is attached in chat, or is a local file**, call `upload_media`
-first. With no `files` argument it opens an upload panel the user drops the file
-into; it returns a hosted CDN URL. Pass a short `label` so the panel says what
-it is for, e.g. `label: "the photo to animate"`.
+**If the image is attached in chat, or is a local file, upload it yourself.**
+Never ask the user to upload it again. Call `prepare_upload`, then run the
+`curl` it returns from where the file is (your code sandbox, e.g.
+`/mnt/user-data/uploads/…`, or the user's machine). The reply's `fileUrl` is the
+hosted URL.
+
+Only if you have no code environment, or the `curl` is refused (the sandbox's
+network allowlist blocks VOSU), call `upload_media`. It opens an upload panel,
+so tell the user to pick the file there: a chat attachment does not count. Pass
+a short `label`, e.g. `label: "the photo to animate"`.
 
 Wait for the URL before generating. Do not guess it.
 
