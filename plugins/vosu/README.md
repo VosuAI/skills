@@ -29,9 +29,8 @@ is charged.
 ## Blender tools
 
 The `blender_*` tools let the assistant work in **your own open Blender**: inspect
-the scene, add or move objects, take viewport screenshots and playblasts, and — for
-anything the structured tools don't cover — run a `bpy` script or install a
-single-file add-on. They act only when you have Blender open with the VOSU add-on
+the scene, add, move or delete objects, and take viewport screenshots and
+playblasts. They act only when you have Blender open with the VOSU add-on
 signed in to your account, only on your scene, and only when you ask. They are not
 offered in ChatGPT, where there is no local Blender to drive.
 

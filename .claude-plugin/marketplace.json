@@ -14,7 +14,7 @@
       "source": "./plugins/vosu",
       "description": "Generate images, videos and 3D models with Nano Banana 2, Seedance, Veo, Kling, Flux and more \u2014 and drive Blender \u2014 on your VOSU credits.",
       "category": "design",
-      "version": "1.1.0"
+      "version": "1.2.0"
     }
   ]
 }

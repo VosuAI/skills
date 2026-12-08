@@ -36,13 +36,13 @@ asked to sign in to VOSU once.
 | `show_media` | free | Gallery of everything you've generated |
 | `show_images` / `show_videos` | free | Gallery of one kind |
 | `get_generation_status` | free | Check a job by id |
-| `prepare_upload` | free | Claude uploads a file it can read (a chat attachment or local file) with one `curl` |
+| `prepare_upload` | free | Claude uploads a file it can read (a chat attachment or local file) to a signed upload URL |
 | `upload_media` | free | Upload panel for a file Claude cannot reach, get a hosted URL |
 | `generate_image` | spends credits | Text → image, or edit an existing image |
 | `generate_video_model` | spends credits | Text → video, or animate an image |
 | `upscale_image` | spends credits | Make an existing image bigger and sharper without redrawing it (VOSU Upscaler by default) |
 | `generate_3d` | spends credits (hundreds per model) | Image → textured 3D model (`.glb`) |
-| `blender_*` (8 tools) | free | Drive your open Blender — **Claude and Codex only**, needs the VOSU Blender add-on signed in |
+| `blender_*` (6 tools) | free | Drive your open Blender — **Claude and Codex only**, needs the VOSU Blender add-on signed in |
 
 Every prompt passes a content-safety check before anything is charged.
 
