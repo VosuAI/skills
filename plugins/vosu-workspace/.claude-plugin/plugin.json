@@ -1,0 +1,24 @@
+{
+  "name": "vosu-workspace",
+  "displayName": "VOSU Workspace",
+  "version": "1.0.0",
+  "description": "Organize your VOSU creative workspace from Claude: projects, folders, tags and the media library, brand kits, editable designs, and your open Blender scene.",
+  "author": {
+    "name": "VOSU AI",
+    "url": "https://vosu.ai"
+  },
+  "homepage": "https://vosu.ai/mcp",
+  "repository": "https://github.com/VosuAI/skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://vosu.ai/policy/privacy",
+  "keywords": [
+    "assets",
+    "blender",
+    "brand-kit",
+    "creative",
+    "design",
+    "library",
+    "mcp",
+    "workspace"
+  ]
+}
