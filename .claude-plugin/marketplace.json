@@ -21,7 +21,7 @@
       "source": "./plugins/vosu-workspace",
       "description": "Organize your VOSU creative workspace: projects, folders, tags, brand kits, editable designs and your open Blender scene.",
       "category": "design",
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   ]
 }
