@@ -1,7 +1,7 @@
 {
   "name": "vosu-workspace",
   "displayName": "VOSU Workspace",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Organize your VOSU creative workspace from Claude: projects, folders, tags and the media library, brand kits, editable designs, and your open Blender scene.",
   "author": {
     "name": "VOSU AI",
