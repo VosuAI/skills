@@ -58,6 +58,13 @@ Every prompt passes a content-safety check before anything is charged.
 The assistant picks these up from what you ask; you can also invoke one by name
 (`/vosu:generate` in Claude, `$vosu:generate` in Codex).
 
+## Also in this repository: VOSU Workspace
+
+`plugins/vosu-workspace` is a second plugin for organizing your VOSU workspace
+(library, brand kits, editable designs, your open Blender scene). It has no
+generation skills. Claude Code only:
+`/plugin install vosu-workspace --marketplace VosuAI/skills`.
+
 ## Layout
 
 ```

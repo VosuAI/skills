@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vosu": {
+      "type": "http",
+      "url": "https://vosu.ai/mcp",
+      "headers": {
+        "X-Vosu-Scope": "workspace"
+      }
+    }
+  }
+}
